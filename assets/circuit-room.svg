@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="static" width="960" height="216" viewBox="0 0 960 216" role="img" aria-labelledby="title description">
+  <title id="title">Open Circuit Room</title>
+  <desc id="description">Launch the live 3D neural network simulator. The illustration shows activation moving through input, hidden and output layers.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#101b2a"/>
+      <stop offset="1" stop-color="#16152d"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#9eaff9" opacity=".34"/>
+    </pattern>
+  </defs>
+  <style>
+    .activation { stroke-dasharray: 25 267; animation: activate 3.2s linear infinite; }
+    .activation:nth-child(2) { animation-delay: -1.6s; }
+    @keyframes activate { from { stroke-dashoffset: 292; } to { stroke-dashoffset: 0; } }
+    #static:target .activation { animation: none; opacity: 0; }
+    @media (prefers-reduced-motion: reduce) { .activation { animation: none; opacity: 0; } }
+  </style>
+  <rect x=".5" y=".5" width="959" height="215" rx="12" fill="url(#bg)" stroke="#46547c"/>
+  <rect x="512" y="19" width="417" height="178" rx="8" fill="url(#dots)"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="42" y="79" fill="#f5f0ff" font-size="46" font-weight="700" letter-spacing="-1">Circuit Room</text>
+    <text x="44" y="114" fill="#c5d6ec" font-size="20">Explore a neural network while it learns.</text>
+    <rect x="43" y="140" width="172" height="38" rx="6" fill="#9cf3dd"/>
+    <text x="58" y="165" fill="#102638" font-size="16" font-weight="700">Open simulator</text>
+    <path d="M184 159H199M194 154L199 159L194 164" fill="none" stroke="#102638" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="none" stroke="#786fac" stroke-opacity=".56" stroke-width="1.25">
+    <path d="M582 71L722 50M582 71L722 87M582 71L722 124M582 71L722 161M582 106L722 50M582 106L722 87M582 106L722 124M582 106L722 161M582 141L722 50M582 141L722 87M582 141L722 124M582 141L722 161"/>
+    <path d="M722 50L862 85M722 50L862 127M722 87L862 85M722 87L862 127M722 124L862 85M722 124L862 127M722 161L862 85M722 161L862 127"/>
+  </g>
+  <g fill="none" stroke="#a5f3e6" stroke-width="2.5" stroke-linecap="round">
+    <path class="activation" d="M582 71L722 87L862 85"/>
+    <path class="activation" d="M582 141L722 124L862 127"/>
+  </g>
+  <g fill="#171c31" stroke="#b49ef0" stroke-width="2">
+    <circle cx="582" cy="71" r="6"/><circle cx="582" cy="106" r="6"/><circle cx="582" cy="141" r="6"/>
+    <circle cx="722" cy="50" r="6"/><circle cx="722" cy="87" r="6"/><circle cx="722" cy="124" r="6"/><circle cx="722" cy="161" r="6"/>
+    <circle cx="862" cy="85" r="7"/><circle cx="862" cy="127" r="7"/>
+  </g>
+  <g fill="#c5d6ec" font-family="ui-monospace, Menlo, monospace" font-size="13" text-anchor="middle" letter-spacing="1">
+    <text x="582" y="188">INPUT</text><text x="722" y="188">HIDDEN</text><text x="862" y="188">OUTPUT</text>
+  </g>
+</svg>

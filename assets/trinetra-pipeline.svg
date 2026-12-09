@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="static" width="960" height="146" viewBox="0 0 960 146" role="img" aria-labelledby="title">
+  <title id="title">Trinetra Research workflow: tokenize, pretrain, evaluate and inspect, and run locally</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#141227"/>
+      <stop offset="1" stop-color="#241b39"/>
+    </linearGradient>
+    <linearGradient id="flow">
+      <stop stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#d1b7ff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .flow { stroke-dasharray: 44 710; animation: flow 4.8s linear infinite; }
+    @keyframes flow { from { stroke-dashoffset: 754; } to { stroke-dashoffset: 0; } }
+    #static:target .flow { animation: none; opacity: 0; }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none; opacity: 0; } }
+  </style>
+  <rect x=".5" y=".5" width="959" height="145" rx="12" fill="url(#bg)" stroke="#514368"/>
+  <path d="M130 55H830" fill="none" stroke="#624f87" stroke-width="2"/>
+  <path class="flow" d="M130 55H830" fill="none" stroke="url(#flow)" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#211932" stroke="#ba9bf0" stroke-width="1.5">
+    <circle cx="130" cy="55" r="24"/><circle cx="363" cy="55" r="24"/>
+    <circle cx="597" cy="55" r="24"/><circle cx="830" cy="55" r="24"/>
+  </g>
+  <g fill="none" stroke="#a5f3e6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M117 48V43H123M137 43H143V48M117 62V67H123M137 67H143V62M122 51H138M122 56H132M122 61H135"/>
+    <path d="M352 47L363 41L374 47L363 53Z M352 54L363 60L374 54M352 61L363 67L374 61"/>
+    <path d="M587 65V45M587 65H609M591 60L597 51L602 56L608 46"/>
+    <path d="M818 46H842V64H818Z M822 51L827 55L822 59M830 59H838"/>
+  </g>
+  <g fill="#f2eaff" font-family="system-ui, sans-serif" font-size="22" font-weight="650" text-anchor="middle">
+    <text x="130" y="116">Tokenize</text><text x="363" y="116">Pretrain</text>
+    <text x="597" y="116">Evaluate &amp; inspect</text><text x="830" y="116">Run locally</text>
+  </g>
+</svg>
