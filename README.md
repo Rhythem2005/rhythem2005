@@ -1,73 +1,57 @@
 <div align="center">
-
-# Rhythem Sabharwal
-
-### AI Engineer || Independent AI Researcher || Full Stack Developer &nbsp;•&nbsp; Building AI Products & LLMs from Scratch
-
-<p>
-<a href="https://portfolio-pqfa.vercel.app/" target="_blank">
-<img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://trinetra-research.vercel.app/" target="_blank">
-<img src="https://img.shields.io/badge/Trinetra_Research-Visit-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/rhythem-sabharwal-a9027529b/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:rhythemsabharwal@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://x.com/jaiiissssss" target="_blank">
-<img src="https://img.shields.io/badge/X-@jaiiissssss-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/u/rhythemsabahrwal/" target="_blank">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-</p>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;AI%2FML+Engineer;Independent+AI+Researcher+%40+Trinetra+Research;Pretraining+LLMs+from+Scratch+(Kaal+%26+Shunya);FastAPI+%7C+React+%7C+PyTorch+%7C+TensorFlow;Building+FoodLens+AI;Always+Learning+Something+New" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Rhythem2005&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
-
+  <h1><img src="./assets/profile-banner.svg" alt="Rhythem Sabharwal, independent AI researcher and full-stack developer" width="960"></h1>
+  <p>
+    <a href="https://rhythem-portfolio.vercel.app/">Portfolio</a> ·
+    <a href="https://trinetra-research.vercel.app/">Trinetra Research</a> ·
+    <a href="https://www.linkedin.com/in/rhythem-sabharwal-a9027529b/">LinkedIn</a> ·
+    <a href="mailto:rhythemsabharwal@gmail.com">Email</a>
+  </p>
 </div>
 
-<br/>
+I’m a computer science student in New Delhi and the founder of **Trinetra Research**, a student-led initiative where I build and pretrain transformer language models from scratch. I also work on real-time computer vision and closed-loop neural simulations, building the tools and interfaces needed to test them.
 
-## About Me
+## Trinetra Research
 
-- 🎓 **B.Tech, Computer Science & Engineering** — BPIT Delhi (Aug 2023 – Aug 2027 · CGPA: 7.6)
-- 🤖 **MAJOR IN Artificial Intelligence** — IIT Ropar (Aug 2024 – Feb 2026)
-- 🏛️ **Founder, Trinetra Research** — Independent, student-led AI research initiative developing transformer-based language models from scratch
-- 🌱 Currently exploring **AI systems, machine learning, LLM pretraining, agentic workflows, real-time computer vision, and connectome-based neural simulations**
+| Model | Training and validation |
+| --- | --- |
+| **Kaal · 304.35M parameters** | Pretrained for 15,000 steps on over 950M tokens, then trained for another 6,382 steps on 418.25M tokens. Recorded **2.87 validation loss** and **17.68 perplexity**. |
+| **Shunya · 29.99M parameters** | Built a 6-layer, 6-head transformer with 384-dimensional embeddings. Trained on TinyStories and recorded **2.43 validation loss** and **11.38 perplexity**. |
 
-> Computer Science student and independent AI researcher with hands-on experience in Full Stack Development and AI/ML, building end-to-end applications
-using React.js, Python, Flask, FastAPI, Node.js, REST APIs, and MongoDB. Experienced in developing AI applications including
-LLMs, Retrieval-Augmented Generation (RAG), transformer models, NLP, LangChain, OpenCV, and vector databases. Founded Trinetra Research,
-building transformer-based language models from scratch (304M and 30M parameters), real-time object detection pipelines, and closed-loop neural simulations. Skilled in
-building production-oriented applications across frontend, backend, machine learning, and deployment.
+[Research site](https://trinetra-research.vercel.app/) · [Kaal inference engine](https://github.com/Rhythem2005/Inference-Engine-By-Trinetra-Research) · [Weight-space experiments](https://github.com/Rhythem2005/Weight-Space-By-Trinetra-Research) · [30K tokenizer](https://github.com/Rhythem2005/Tokeniser-30K)
 
-**Open to internships, research collaborations, and startup opportunities.**
+## Computer vision and neural simulation
 
-<br/>
+### Adaptive YOLO · Real-time object detection
 
-## Builder Timeline
+I evaluated six approaches using optical flow, selective detection, and frame buffering with YOLOv8n on Argoverse-HD across 177 runs. The pipeline reached **62.10 FPS**, a **49.35%** improvement, and latest-frame buffering reduced streaming latency by **99.18%**. The paper is under review and the code is private pending publication.
 
-```text
-⚒️ CryptoForge       → Frontend Foundations
-🤖 Code Reviewer     → APIs & Backend
-🎨 ArtBot            → Full Stack Development
-🌿 Amrutam           → Rapid UI Building
-🎓 College AI        → RAG Systems
-📚 LeetCode Notes    → Productivity Tools
-🍕 FlavorFind        → Search Engine
-🛡 DocShield         → Deep Learning
-🔎 RAG QA System     → Retrieval-Augmented Generation
-🌾 FarmWise (SIH)    → Crop Disease Detection & Yield Prediction
-🧠 Nova SLM          → Transformers from Scratch
-⚡ Shunya (30M SLM)  → 29.99M Transformer on TinyStories
-🔥 Kaal (304M LLM)   → Large-Scale LLM Pretraining
-🎯 Adaptive YOLO     → Real-Time Object Detection Research
-🪰 FLY Simulator     → Connectome-Based Neural Flight Simulation
-🏛️ Trinetra Research → Independent AI Research Initiative
+### FLY · Connectome-based flight simulation
+
+I built a closed-loop fruit-fly flight simulator using the MaleCNS v1.0 connectome and expanded the modeled circuit to **2,014 neurons and 773,963 synapses**. The simulator met escape-response criteria in **13 of 13 fixed threat tests** and recorded **75% finite-horizon survival** across eight saved obstacle scenarios. The paper is in preparation.
+
+## More projects
+
+- **[RAG Architecture](https://github.com/Rhythem2005/Rag-Architecture)** — A document question-answering pipeline with LangChain, semantic retrieval, FAISS, and Chroma.
+- **[FlavourFind](https://github.com/Rhythem2005/FlavourFind)** — A React and FastAPI app that uses natural-language queries to find and compare food delivery options.
+- **[FarmWise / AgroAI](https://github.com/Rhythem2005/SIH-CROP-YIELD-)** — A Smart India Hackathon project for crop disease detection and yield prediction using OpenCV and XGBoost.
+
+## Technical stack
+
+- **Models and data** · Python, C++, PyTorch, YOLOv8, OpenCV, scikit-learn, NumPy, pandas, LangChain
+- **Applications** · React, Three.js, Tailwind CSS, FastAPI, Flask, Node.js, REST APIs
+- **Storage and deployment** · MongoDB, SQL, Supabase, Git, Vercel, Render
+
+## Education
+
+- **B.Tech in Computer Science and Engineering**, Bhagwan Parshuram Institute of Technology · Aug 2023 – Aug 2027 · CGPA 7.6
+- **Major in Artificial Intelligence**, IIT Ropar · Aug 2024 – Feb 2026
+- **Data Structures & Algorithms in C++**, Coding Blocks · May 2025 – Dec 2025
+
+<details>
+  <summary>GitHub contribution activity</summary>
+  <p><img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Three-dimensional GitHub contribution calendar" width="960"></p>
+</details>
+
+**Open to AI engineering internships and research collaborations.**
+
+[Email](mailto:rhythemsabharwal@gmail.com) · [X](https://x.com/jaiiissssss) · [LeetCode](https://leetcode.com/u/rhythemsabahrwal/)
