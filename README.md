@@ -2,11 +2,14 @@
 
 # Rhythem Sabharwal
 
-### AI Engineer || Full Stack Developer &nbsp;•&nbsp; Building AI Product
+### AI Engineer || Independent AI Researcher || Full Stack Developer &nbsp;•&nbsp; Building AI Products & LLMs from Scratch
 
 <p>
 <a href="https://portfolio-pqfa.vercel.app/" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://trinetra-research.vercel.app/" target="_blank">
+<img src="https://img.shields.io/badge/Trinetra_Research-Visit-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/rhythem-sabharwal-a9027529b/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -22,7 +25,7 @@
 </a>
 </p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;AI%2FML+Engineer;FastAPI+%7C+React+%7C+TensorFlow;Building+FoodLens+AI;Always+Learning+Something+New" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;AI%2FML+Engineer;Independent+AI+Researcher+%40+Trinetra+Research;Pretraining+LLMs+from+Scratch+(Kaal+%26+Shunya);FastAPI+%7C+React+%7C+PyTorch+%7C+TensorFlow;Building+FoodLens+AI;Always+Learning+Something+New" />
 
 <br/>
 
@@ -34,169 +37,37 @@
 
 ## About Me
 
-- 🎓 **B.Tech, Computer Science & Engineering** — BPIT Delhi (2023–2027)
-- 🤖 **MAJOR IN Artificial Intelligence** — IIT Ropar (2023-2024)
-- 🌱 Currently exploring **AI systems, machine learning, LLM's and agentic workflows**
+- 🎓 **B.Tech, Computer Science & Engineering** — BPIT Delhi (Aug 2023 – Aug 2027 · CGPA: 7.6)
+- 🤖 **MAJOR IN Artificial Intelligence** — IIT Ropar (Aug 2024 – Feb 2026)
+- 🏛️ **Founder, Trinetra Research** — Independent, student-led AI research initiative developing transformer-based language models from scratch
+- 🌱 Currently exploring **AI systems, machine learning, LLM pretraining, agentic workflows, real-time computer vision, and connectome-based neural simulations**
 
-> Computer Science student with hands-on experience in Full Stack Development and AI/ML, building end-to-end applications
+> Computer Science student and independent AI researcher with hands-on experience in Full Stack Development and AI/ML, building end-to-end applications
 using React.js, Python, Flask, FastAPI, Node.js, REST APIs, and MongoDB. Experienced in developing AI applications including
-LLMs, Retrieval-Augmented Generation (RAG), transformer models, NLP, LangChain, OpenCV, and vector databases. Skilled in
+LLMs, Retrieval-Augmented Generation (RAG), transformer models, NLP, LangChain, OpenCV, and vector databases. Founded Trinetra Research,
+building transformer-based language models from scratch (304M and 30M parameters), real-time object detection pipelines, and closed-loop neural simulations. Skilled in
 building production-oriented applications across frontend, backend, machine learning, and deployment.
 
-**Open to internships, collaborations, and startup opportunities.**
+**Open to internships, research collaborations, and startup opportunities.**
 
 <br/>
 
 ## Builder Timeline
 
 ```text
-⚒️ CryptoForge      → Frontend Foundations
-🤖 Code Reviewer    → APIs & Backend
-🎨 ArtBot           → Full Stack Development
-🌿 Amrutam          → Rapid UI Building
-🎓 College AI       → RAG Systems
-📚 LeetCode Notes   → Productivity Tools
-🍕 FlavorFind       → Search Engine
-🛡 DocShield        → Deep Learning
-🔎 RAG QA System    → Retrieval-Augmented Generation
-🧠 Nova SLM         → Transformers from Scratch
-
-```
-
-<br/>
-
-## Featured Projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-🧠 Nova SLM
-
-A 29.9M-parameter decoder-only transformer built from scratch in PyTorch — causal self-attention, GPT-2 tokenization, and a full training pipeline reaching a validation perplexity of 11.
-
-Stack: PyTorch · Python · AdamW · Cosine LR Scheduling
-
-Focus: Transformer architecture · Attention mechanisms · Training pipelines · From-scratch implementation
-
-</td>
-<td width="33%" valign="top">
-
-🔎 RAG Document Q&A
-
-Retrieval-augmented generation system for multi-format document search across PDF, DOCX, and CSV, with semantic search and grounded generation.
-
-Stack: LangChain · FAISS · ChromaDB · Sentence-Transformers
-
-Focus: Vector search · RAG pipelines · Prompt assembly · LLM integration
-
-</td>
-<td width="33%" valign="top">
-
-🍕 FlavorFind
-
-AI-powered food discovery engine that understands natural language queries and surfaces the best options across delivery platforms.
-
-Stack: React · FastAPI · Gemini · Playwright
-
-Focus: Search relevance · Ranking systems · Web scraping · Recommendation engines
-</td>
-<td width="33%" valign="top">
-
-</table>
-
-<br/>
-
-## Tech Stack
-
-**Languages**
-
-<p>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-
-**Frontend**
-
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3"/>
-<img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss"/>
-</p>
-
-**Backend**
-
-<p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js"/>
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi"/>
-<img src="https://img.shields.io/badge/REST_APIs-FF6F00?style=for-the-badge"/>
-</p>
-
-**Databases**
-
-<p>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql"/>
-</p>
-
-## **AI & Machine Learning**
-
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Prompt_Engineering-412991?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/N8N-Agentic_AI-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-</p>
-
-**Tools & Platforms**
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel"/>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode"/>
-<img src="https://img.shields.io/badge/Jupyter_Lab-F37626?style=for-the-badge&logo=jupyter"/>
-</p>
-
-<br/>
-
-## Current Focus
-
-```text
-React → FastAPI → Machine Learning → Deep Learning → LLM's → RAG → Scalable AI Products.
-```
-
-<br/>
-
-## Contribution Activity
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Rhythem2005/Rhythem2005/profile-3d-contrib/profile-night-rainbow.svg" width="90%"/>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rhythem2005/Rhythem2005/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rhythem2005/Rhythem2005/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Rhythem2005/Rhythem2005/output/github-snake.svg" width="90%" />
-</picture>
-
-<br/><br/>
-
-<div align="center">
-
-**Building products. Learning publicly. Improving continuously.**
-
-</div>
+⚒️ CryptoForge       → Frontend Foundations
+🤖 Code Reviewer     → APIs & Backend
+🎨 ArtBot            → Full Stack Development
+🌿 Amrutam           → Rapid UI Building
+🎓 College AI        → RAG Systems
+📚 LeetCode Notes    → Productivity Tools
+🍕 FlavorFind        → Search Engine
+🛡 DocShield         → Deep Learning
+🔎 RAG QA System     → Retrieval-Augmented Generation
+🌾 FarmWise (SIH)    → Crop Disease Detection & Yield Prediction
+🧠 Nova SLM          → Transformers from Scratch
+⚡ Shunya (30M SLM)  → 29.99M Transformer on TinyStories
+🔥 Kaal (304M LLM)   → Large-Scale LLM Pretraining
+🎯 Adaptive YOLO     → Real-Time Object Detection Research
+🪰 FLY Simulator     → Connectome-Based Neural Flight Simulation
+🏛️ Trinetra Research → Independent AI Research Initiative
