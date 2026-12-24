@@ -13,7 +13,7 @@
   </p>
 </div>
 
-**I build AI systems and the interfaces that let people see how they work.** I’m a computer science student in New Delhi and the founder of Trinetra Research. My work ranges from training small language models and inspecting their behavior to building live 3D simulations, document Q&A systems, and full-stack products.
+**I build AI systems and the interfaces that let people see how they work.** I’m a computer science student in New Delhi and the founder of Trinetra Research. My work ranges from training language models and inspecting their behavior to building live 3D simulations, document Q&A systems, and full-stack products.
 
 [**Trinetra Research**](#trinetra-research) · [**Vision & simulation**](#vision-and-neural-simulation) · [**Projects & demos**](#projects-and-live-demos) · [**Stack & education**](#stack-and-education) · [**GitHub activity**](#github-activity)
 
